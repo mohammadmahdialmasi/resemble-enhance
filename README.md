@@ -45,6 +45,16 @@ We provide a web demo built with Gradio, you can try it out [here](https://huggi
 python app.py
 ```
 
+### Bilingual WAV interface / رابط دوزبانه برای فایل WAV
+
+Run `python app.py`, upload a WAV file, and select **Enhance the denoised audio** if you want the denoiser output to be used as the enhancer input. The interface returns both the denoised and enhanced audio.
+
+برنامه را با دستور `python app.py` اجرا کنید و فایل WAV را بارگذاری کنید. اگر می‌خواهید صدای حذف‌نویز‌شده وارد مرحله‌ی بهبود شود، گزینه‌ی **Enhance the denoised audio** را فعال کنید. خروجی هر دو مرحله نمایش داده می‌شود.
+
+The pretrained model operates on audio and does not require speech-to-text, a language choice, or language detection. It can process speech in different languages, but results depend on how well the input matches the model's training data.
+
+مدل از روی سیگنال صوتی کار می‌کند و به تبدیل گفتار به متن، انتخاب زبان یا تشخیص زبان نیاز ندارد. بااین‌حال، کیفیت خروجی به میزان شباهت صدای ورودی به داده‌های آموزش مدل بستگی دارد.
+
 ## Train your own model
 
 ### Data Preparation
